@@ -1,0 +1,119 @@
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(rgb(187, 205, 228), rgb(14, 117, 191));
+}
+p.today-temp {
+    font-size: 70px;
+    margin-bottom: 0;
+}
+p.today-Faren-Cels{
+    font-size: 35px;
+    padding-top: 40px;}
+p.temp {
+    font-size: 35px;}
+p.Faren-Cels {
+    font-size: 17px;
+    padding-top: 20px}
+label{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;    
+    transition: color 0.2s ease-in-out;
+}
+label:hover {
+    color:bisque;
+}
+input{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    width:100px;
+    border-radius: 30px;
+    margin: 0 auto;
+    transition: width 0.3s ease-in-out
+}
+input:hover{
+    width: 500px;
+}
+div.gridContainer {
+    display: grid;
+
+    grid-template-columns: 1fr 1.5fr;
+    padding: 30px;
+}
+
+div.card{
+    display:flex;
+    flex-direction: column;
+}
+div.rightContainer {
+    display:grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+
+    border: 3.5px solid rgba(0, 0, 0, 0.5);
+    border-radius: 7%;
+    padding: 30px;
+
+    background-image: url(Background.Image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    box-shadow: 0px 20px 10px -5px;
+
+    transition: box-shadow 0.25s ease-in-out, transform 0.25s ease-in-out;
+    
+}
+div.rightContainer:hover {
+    box-shadow: 10px 25px 10px -7px;
+    transform: scale(1.03);
+}
+div.leftContainer {
+    border: 3.5px solid rgba(0, 0, 0, 0.5);
+    border-radius: 7%;
+    padding: 30px;
+
+    background-image: url(https://media.istockphoto.com/id/1891623651/vector/cloudscape-in-bright-blue-sky.jpg?s=612x612&w=0&k=20&c=5bwkWCPlkGvvyKn10qYAq22SbAqcGlS_mqr_W-B9HHY=);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    box-shadow: 0px 20px 10px -5px;
+
+    transition: box-shadow 0.25s ease-in-out, transform 0.25s ease-in-out;
+}
+div.leftContainer:hover {
+    box-shadow: 10px 25px 10px -7px;
+    transform: scale(1.05);
+
+}
+
+div.head {
+    display: block;
+}
+div.flex-row{
+    display: flex;
+    flex-direction: row;
+}
+
+footer{
+    font-size: x-small;
+}
+
+@media (max-width: 900px) {
+    div.gridContainer {
+    display: flex;
+    flex-direction: column;
+    }
+
+    div.leftContainer{
+        width: 550px;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    div.rightContainer {
+        width: 600px;
+        margin: 0 auto;
+        align-items: center;
+    }
+}
